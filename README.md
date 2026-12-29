@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ThanojKumarPantangi/MelodifyDesktop/main/resources/icon.png" alt="Melodify Desktop" width="112" />
+  <img src="https://github.com/ThanojKumarPantangi/MelodifyDesktopRelease/blob/main/icon.png" alt="Melodify Desktop" width="112" />
 </p>
 
 <h1 align="center">Melodify Desktop v1.0.1</h1>
