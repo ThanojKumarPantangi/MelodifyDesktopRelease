@@ -2,7 +2,7 @@
   <img src="https://github.com/ThanojKumarPantangi/MelodifyDesktopRelease/blob/main/icon.png" alt="Melodify Desktop" width="112" />
 </p>
 
-<h1 align="center">Melodify Desktop v1.0.1</h1>
+<h1 align="center">Melodify Desktop</h1>
 
 <p align="center">
   <strong>Native desktop client for Melodify</strong> — built in Go with hardware-accelerated rendering and zero Electron overhead for macOS, Windows, and Linux.
